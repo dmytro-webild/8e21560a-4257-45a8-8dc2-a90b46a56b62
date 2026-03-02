@@ -56,16 +56,16 @@ export default function LandingPage() {
           background={{ variant: "aurora" }}
           carouselItems={[
             {
-              id: "1",              imageSrc: "http://img.b2bpic.net/free-photo/elegant-cozy-office-lifestyle_23-2149636247.jpg",              imageAlt: "portfolio professional workspace creative"
+              id: "1",              imageSrc: "http://img.b2bpic.net/free-photo/elegant-cozy-office-lifestyle_23-2149636247.jpg?_wi=1",              imageAlt: "portfolio professional workspace creative"
             },
             {
-              id: "2",              imageSrc: "http://img.b2bpic.net/free-photo/professional-asian-businesswoman-working-her-office-via-laptop_7861-1636.jpg",              imageAlt: "designer working desk modern"
+              id: "2",              imageSrc: "http://img.b2bpic.net/free-photo/professional-asian-businesswoman-working-her-office-via-laptop_7861-1636.jpg?_wi=1",              imageAlt: "designer working desk modern"
             },
             {
-              id: "3",              imageSrc: "http://img.b2bpic.net/free-photo/people-studying-hard-table_23-2147656357.jpg",              imageAlt: "creative project team collaboration"
+              id: "3",              imageSrc: "http://img.b2bpic.net/free-photo/people-studying-hard-table_23-2147656357.jpg?_wi=1",              imageAlt: "creative project team collaboration"
             },
             {
-              id: "4",              imageSrc: "http://img.b2bpic.net/free-photo/young-coworkers-sharing-concepts-together_329181-19755.jpg",              imageAlt: "innovation brainstorm ideas meeting"
+              id: "4",              imageSrc: "http://img.b2bpic.net/free-photo/young-coworkers-sharing-concepts-together_329181-19755.jpg?_wi=1",              imageAlt: "innovation brainstorm ideas meeting"
             },
             {
               id: "5",              imageSrc: "http://img.b2bpic.net/free-photo/asian-female-developer-coding-cloud-computing-applications-pc_482257-124536.jpg",              imageAlt: "design development technology workspace"
@@ -104,16 +104,16 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           features={[
             {
-              id: "1",              title: "Strategic Design",              description: "Thoughtful visual design that aligns with your brand identity and resonates with your target audience through compelling aesthetics and user-centered approach.",              imageSrc: "http://img.b2bpic.net/free-photo/elegant-cozy-office-lifestyle_23-2149636247.jpg",              imageAlt: "Design strategy"
+              id: "1",              title: "Strategic Design",              description: "Thoughtful visual design that aligns with your brand identity and resonates with your target audience through compelling aesthetics and user-centered approach.",              imageSrc: "http://img.b2bpic.net/free-photo/elegant-cozy-office-lifestyle_23-2149636247.jpg?_wi=2",              imageAlt: "Design strategy"
             },
             {
-              id: "2",              title: "Development",              description: "Clean, scalable code that brings designs to life. Expertise in modern web technologies and frameworks to create performant, responsive digital products.",              imageSrc: "http://img.b2bpic.net/free-photo/professional-asian-businesswoman-working-her-office-via-laptop_7861-1636.jpg",              imageAlt: "Web development"
+              id: "2",              title: "Development",              description: "Clean, scalable code that brings designs to life. Expertise in modern web technologies and frameworks to create performant, responsive digital products.",              imageSrc: "http://img.b2bpic.net/free-photo/professional-asian-businesswoman-working-her-office-via-laptop_7861-1636.jpg?_wi=2",              imageAlt: "Web development"
             },
             {
-              id: "3",              title: "Brand Strategy",              description: "Comprehensive brand development that establishes clear identity, messaging, and positioning to differentiate you in the marketplace and connect with customers.",              imageSrc: "http://img.b2bpic.net/free-photo/people-studying-hard-table_23-2147656357.jpg",              imageAlt: "Brand strategy"
+              id: "3",              title: "Brand Strategy",              description: "Comprehensive brand development that establishes clear identity, messaging, and positioning to differentiate you in the marketplace and connect with customers.",              imageSrc: "http://img.b2bpic.net/free-photo/people-studying-hard-table_23-2147656357.jpg?_wi=2",              imageAlt: "Brand strategy"
             },
             {
-              id: "4",              title: "User Experience",              description: "Research-driven UX design that prioritizes user needs, creates intuitive interfaces, and delivers seamless experiences across all digital touchpoints.",              imageSrc: "http://img.b2bpic.net/free-photo/young-coworkers-sharing-concepts-together_329181-19755.jpg",              imageAlt: "User experience"
+              id: "4",              title: "User Experience",              description: "Research-driven UX design that prioritizes user needs, creates intuitive interfaces, and delivers seamless experiences across all digital touchpoints.",              imageSrc: "http://img.b2bpic.net/free-photo/young-coworkers-sharing-concepts-together_329181-19755.jpg?_wi=2",              imageAlt: "User experience"
             }
           ]}
           gridVariant="uniform-4-items"
@@ -134,15 +134,15 @@ export default function LandingPage() {
           products={[
             {
               id: "1",              brand: "Tech Startup",              name: "Mobile App Redesign",              price: "2024",              rating: 5,
-              reviewCount: "Client Success",              imageSrc: "http://img.b2bpic.net/free-photo/elegant-cozy-office-lifestyle_23-2149636247.jpg",              imageAlt: "Mobile app project"
+              reviewCount: "Client Success",              imageSrc: "http://img.b2bpic.net/free-photo/elegant-cozy-office-lifestyle_23-2149636247.jpg?_wi=3",              imageAlt: "Mobile app project"
             },
             {
               id: "2",              brand: "E-Commerce Brand",              name: "Website Overhaul",              price: "2024",              rating: 5,
-              reviewCount: "Award Winner",              imageSrc: "http://img.b2bpic.net/free-photo/professional-asian-businesswoman-working-her-office-via-laptop_7861-1636.jpg",              imageAlt: "E-commerce website"
+              reviewCount: "Award Winner",              imageSrc: "http://img.b2bpic.net/free-photo/professional-asian-businesswoman-working-her-office-via-laptop_7861-1636.jpg?_wi=3",              imageAlt: "E-commerce website"
             },
             {
               id: "3",              brand: "Marketing Agency",              name: "Campaign Design",              price: "2023",              rating: 5,
-              reviewCount: "Featured Work",              imageSrc: "http://img.b2bpic.net/free-photo/people-studying-hard-table_23-2147656357.jpg",              imageAlt: "Marketing campaign"
+              reviewCount: "Featured Work",              imageSrc: "http://img.b2bpic.net/free-photo/people-studying-hard-table_23-2147656357.jpg?_wi=3",              imageAlt: "Marketing campaign"
             }
           ]}
           gridVariant="uniform-4-items"
