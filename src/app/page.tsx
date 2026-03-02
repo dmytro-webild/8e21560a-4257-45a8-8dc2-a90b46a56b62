@@ -37,7 +37,7 @@ export default function LandingPage() {
           button={{
             text: "Get Started",            href: "#contact"
           }}
-          animateOnLoad={false}
+          animateOnLoad={true}
         />
       </div>
 
